@@ -13,6 +13,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderManagement.Tests", "Te
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderManagement.Application", "Core\OrderManagement.Application\OrderManagement.Application.csproj", "{FD7BC70D-755B-4E50-B56E-24A7383D651B}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{82964850-1D51-4FF8-8FD8-F27A2692B0E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderManagement.Infrastructure", "Infrastructure\OrderManagement.Infrastructure\OrderManagement.Infrastructure.csproj", "{01414C9F-F53E-43BA-B6A0-DF43E5F98EF9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{2A053BDE-F463-4302-B152-5C8CAC386B02}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -31,6 +37,10 @@ Global
 		{FD7BC70D-755B-4E50-B56E-24A7383D651B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FD7BC70D-755B-4E50-B56E-24A7383D651B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FD7BC70D-755B-4E50-B56E-24A7383D651B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01414C9F-F53E-43BA-B6A0-DF43E5F98EF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01414C9F-F53E-43BA-B6A0-DF43E5F98EF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01414C9F-F53E-43BA-B6A0-DF43E5F98EF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01414C9F-F53E-43BA-B6A0-DF43E5F98EF9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -39,6 +49,7 @@ Global
 		{8E365236-289D-4D69-AF8F-F87E1B568129} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{129F5B43-3128-47F0-BEC6-D9E294A479B0} = {67133E46-A388-49EC-8255-E7704B60B2AA}
 		{FD7BC70D-755B-4E50-B56E-24A7383D651B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{01414C9F-F53E-43BA-B6A0-DF43E5F98EF9} = {82964850-1D51-4FF8-8FD8-F27A2692B0E6}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {89CF64DB-4BED-4ED4-A104-F29A84D2BED7}
