@@ -1,6 +1,6 @@
 ﻿using Moq;
 using OrderManagement.Application.Abstractions.Persistence;
-using OrderManagement.Application.Orders.Commands.Queries.GetOrderById;
+using OrderManagement.Application.Orders.Queries.GetOrderById;
 using OrderManagement.Domain.Entities;
 using OrderManagement.Domain.Enums;
 using OrderManagement.Domain.Exceptions;

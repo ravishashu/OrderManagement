@@ -1,12 +1,14 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using OrderManagement.Application.Abstractions.Services;
 
-namespace OrderManagement.Infrastructure.Services
+namespace OrderManagement.Infrastructure.Services;
+
+public sealed class SequentialOrderIdGenerator : IOrderIdGenerator
 {
-    internal class SequentialOrderIdGenerator
+    private int _counter = 0;
+
+    public string Generate()
     {
+        var next = Interlocked.Increment(ref _counter);
+        return $"O{next:D3}";
     }
 }

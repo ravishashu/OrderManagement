@@ -4,7 +4,7 @@ using OrderManagement.Application.Common.Mappings;
 using OrderManagement.Application.DTOs;
 using OrderManagement.Domain.Exceptions;
 
-namespace OrderManagement.Application.Orders.Commands.Queries.GetOrderById
+namespace OrderManagement.Application.Orders.Queries.GetOrderById
 {
     public sealed class GetOrderByIdQueryHandler : IRequestHandler<GetOrderByIdQuery, OrderDto>
     {

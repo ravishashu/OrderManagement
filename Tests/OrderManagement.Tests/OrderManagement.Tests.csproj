@@ -16,6 +16,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\Core\OrderManagement.Application\OrderManagement.Application.csproj" />
     <ProjectReference Include="..\..\Core\OrderManagement.Domain\OrderManagement.Domain.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\OrderManagement.Infrastructure\OrderManagement.Infrastructure.csproj" />
   </ItemGroup>
 
   <ItemGroup>

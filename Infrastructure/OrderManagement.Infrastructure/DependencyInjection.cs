@@ -1,12 +1,19 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using Microsoft.Extensions.DependencyInjection;
+using OrderManagement.Application.Abstractions.Persistence;
+using OrderManagement.Application.Abstractions.Services;
+using OrderManagement.Infrastructure.Persistence;
+using OrderManagement.Infrastructure.Services;
 
-namespace OrderManagement.Infrastructure
+namespace OrderManagement.Infrastructure;
+
+public static class DependencyInjection
 {
-    internal class DependencyInjection
+    public static IServiceCollection AddInfrastructure(this IServiceCollection services)
     {
+        services.AddSingleton<InMemoryDbContext>();
+        services.AddSingleton<IOrderRepository, InMemoryOrderRepository>();
+        services.AddSingleton<IOrderIdGenerator, SequentialOrderIdGenerator>();
+
+        return services;
     }
 }
